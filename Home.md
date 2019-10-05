@@ -3,7 +3,7 @@
 1. [Live streaming](https://github.com/system66/busy4.me/wiki/_new#%EF%B8%8F-live-streaming)
 2. [Cron](https://github.com/system66/busy4.me/wiki/_new#%EF%B8%8F-cron)
 3. [Database](https://github.com/system66/busy4.me/wiki/_new#%EF%B8%8F-database)
-4. [Copyrights](https://github.com/system66/busy4.me/wiki/_new#--copyrights)
+4. [Copyrights](https://github.com/system66/busy4.me/wiki#--copyrights)
 * Elo
 * Kolo
 
